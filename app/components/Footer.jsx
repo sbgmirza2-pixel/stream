@@ -30,7 +30,7 @@ export default function Footer() {
             <span className="text-xl font-bold text-[#167a36]">Fútbol Libre</span>
           </Link>
           <p className="text-sm text-gray-600 leading-relaxed">
-            Fútbol Libre provides today's football schedule, kickoff times, competitions and sports channels to follow live matches from different countries.
+            En Fútbol Libre tienes el calendario de partidos de hoy, los horarios, las competiciones y los canales deportivos para seguir en vivo juegos de varios países.
           </p>
         </div>
 

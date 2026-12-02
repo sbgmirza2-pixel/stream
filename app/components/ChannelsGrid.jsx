@@ -12,13 +12,13 @@ const itemListJsonLd = {
     '@type': 'ListItem',
     position: i + 1,
     name: channel.name,
-    url: `${SITE_URL}/en-vivo/${channel.id}`,
+    url: `${SITE_URL}/en-vivo/${channel.id}/`,
   })),
 };
 
 export default function ChannelsGrid() {
   return (
-    <section className="my-8">
+    <section id="canales" className="my-8 scroll-mt-24">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{

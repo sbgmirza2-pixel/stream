@@ -61,8 +61,9 @@ export default function AgendaList({ matches }) {
 
   return (
     <section
+      id="agenda"
       aria-labelledby="agenda-titulo"
-      className="bg-white border border-gray-200 rounded-md shadow-sm my-6 overflow-hidden max-w-5xl mx-auto"
+      className="scroll-mt-24 bg-white border border-gray-200 rounded-md shadow-sm my-6 overflow-hidden max-w-5xl mx-auto"
     >
       {/* Green Header (ab H2: H1 > H2 > H3 hierarchy sahi) */}
       <h2 id="agenda-titulo" className="bg-[#167a36] text-white px-4 py-3 font-bold text-center text-lg">

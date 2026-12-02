@@ -39,7 +39,7 @@ export async function generateMetadata({ params }) {
     };
   }
 
-  const path = `${CHANNEL_PATH}/${channel.id}`;
+  const path = `${CHANNEL_PATH}/${channel.id}/`;
   const title = `Ver ${channel.name} en vivo`;
   const description =
     truncate(channel.description) ||
@@ -82,7 +82,7 @@ async function StreamContent({ params }) {
     );
   }
 
-  const url = `${SITE_URL}${CHANNEL_PATH}/${channel.id}`;
+  const url = `${SITE_URL}${CHANNEL_PATH}/${channel.id}/`;
   const description = truncate(channel.description);
 
   const jsonLd = {

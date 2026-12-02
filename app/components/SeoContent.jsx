@@ -17,18 +17,15 @@ export function IntroSection() {
       <p className={p}>
         Quien sigue el fútbol casi siempre busca la manera más fácil de encontrar información en
         internet. El nombre Futbol Libre se asocia con páginas de fútbol donde se pueden revisar
-        datos de los partidos, calendarios de eventos deportivos y, en algunas, enlaces para ver
-        los juegos en vivo.
+        datos de los partidos, <Link href="/#agenda" className={link}>calendarios de eventos deportivos</Link> y, en algunas, <Link href="/#canales" className={link}>enlaces para ver
+        los juegos en vivo</Link>.
       </p>
 
       <h2 className={h2}>¿Qué es Futbol Libre?</h2>
       <p className={p}>
-        <Link href="/" className={link}>
-          Libre Futbol
-        </Link>{' '}
-        es como se le llama a las páginas web con información sobre fútbol.
+        Libre Futbol es como se le llama a las páginas web con información sobre fútbol.
         Dependiendo de la página, ahí hay calendarios, noticias deportivas, marcadores en vivo,
-        novedades de los torneos o datos sobre las transmisiones de partidos en vivo.
+        novedades de los torneos o datos sobre las <Link href="/#canales" className={link}>transmisiones de partidos en vivo</Link>.
       </p>
       <p className={p}>
         Para enterarse de qué partidos vienen y cómo van los torneos, los aficionados pueden
@@ -45,13 +42,13 @@ export function MatchesSection() {
     <section className="space-y-3">
       <h2 className={h2}>Partidos de fútbol de hoy y próximos encuentros</h2>
       <p className={p}>
-        Antes de que arranque un torneo, mucha gente busca el calendario de partidos. Ahí, en un
+        Antes de que arranque un torneo, mucha gente busca el <Link href="/#agenda" className={link}>calendario de partidos</Link>. Ahí, en un
         solo lugar, se ve qué equipos participan, qué día juegan y a qué hora empieza cada
         encuentro.
       </p>
       <p className={p}>Un calendario de partidos de fútbol incluye:</p>
       <ul className={ul}>
-        <li>Los partidos de hoy</li>
+        <li><Link href="/#agenda" className={link}>Los partidos de hoy</Link></li>
         <li>Los próximos partidos</li>
         <li>Nombres de los equipos e información del torneo</li>
         <li>Fechas y horas de inicio de cada partido</li>
@@ -119,16 +116,16 @@ export function LeaguesSection() {
       <h2 className={h2}>Canales deportivos</h2>
       <p className={p}>
         Si eres aficionado al fútbol, seguro quieres saber en qué canal pasan tus partidos
-        favoritos y otros eventos deportivos. Estos son algunos de los canales deportivos de la
+        favoritos y otros eventos deportivos. Estos son algunos de los <Link href="/#canales" className={link}>canales deportivos</Link> de la
         televisión mexicana:
       </p>
       <ul className={`${ul} grid grid-cols-2 sm:grid-cols-4 gap-x-6 list-inside`}>
-        <li>ESPN 1</li>
-        <li>ESPN 2</li>
-        <li>ESPN 3</li>
-        <li>FOX Sports 1</li>
-        <li>FOX Sports 2</li>
-        <li>FOX Sports 3</li>
+        <li><Link href="/en-vivo/espn-1" className={link}>ESPN 1</Link></li>
+        <li><Link href="/en-vivo/espn-2" className={link}>ESPN 2</Link></li>
+        <li><Link href="/en-vivo/espn-3" className={link}>ESPN 3</Link></li>
+        <li><Link href="/en-vivo/fox-sports-1" className={link}>FOX Sports 1</Link></li>
+        <li><Link href="/en-vivo/fox-sports-2" className={link}>FOX Sports 2</Link></li>
+        <li><Link href="/en-vivo/fox-sports-3" className={link}>FOX Sports 3</Link></li>
         <li>FOX Sports Premium</li>
         <li>TUDN</li>
       </ul>
@@ -170,7 +167,7 @@ export function GuideSection() {
       </p>
       <ol className="list-decimal pl-6 space-y-1 text-gray-700 text-sm md:text-base">
         <li>Entra a una página de noticias o resultados de fútbol.</li>
-        <li>Ve a la sección de calendario o partidos.</li>
+        <li>Ve a la sección de <Link href="/#agenda" className={link}>calendario o partidos</Link>.</li>
         <li>Busca a tu equipo o torneo favorito.</li>
         <li>Fíjate en la fecha del partido y en la hora de inicio en tu zona horaria.</li>
         <li>Abre la página web o la aplicación del canal que lo transmite.</li>
@@ -237,11 +234,8 @@ export function GuideSection() {
 
       <p className={p}>
         Entra a{' '}
-        <Link href="/" className={link}>
-          Fútbol Libre
-        </Link>{' '}
-        y consulta los partidos de fútbol de hoy, los horarios, las competiciones y los canales
-        deportivos en vivo. Sigue los juegos de Argentina, México, Chile y más, y míralos en
+        Fútbol Libre y consulta los <Link href="/#agenda" className={link}>partidos de fútbol de hoy</Link>, los horarios, las competiciones y los <Link href="/#canales" className={link}>canales
+        deportivos en vivo</Link>. Sigue los juegos de Argentina, México, Chile y más, y míralos en
         línea gratis.
       </p>
     </section>
