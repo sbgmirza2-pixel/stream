@@ -65,6 +65,12 @@ export default function Footer() {
             >
               Facebook
             </a>
+                 <a
+              href="#"
+              className="px-4 py-2 rounded border border-gray-300 text-sm font-medium text-gray-700 hover:bg-[#167a36] hover:text-white hover:border-[#167a36] transition"
+            >
+              Twitter
+            </a>
           </div>
         </div>
       </div>
